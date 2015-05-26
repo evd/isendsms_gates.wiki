@@ -1,32 +1,32 @@
 Скрипт шлюза представляет собой XML-файл со следующей структурой:
 ```
-    <?xml version="1.0" encoding="UTF-8"?>
-      <gate>
-      <name>GateName</name>
-      <caption>Имя оператора</caption>
-      <type>SMS</type>
-      <class>HTTP</class>
-      <version>1</version>
-      <priority>10</priority>
-      <prefixlist>
-        <prefix start="+7 901100" end="+7 902200" format="1.3.7" tag="1"/>
-        <prefix start="+7 904"/>
-      </prefixlist>
-      <info>
-        <maxsymbols>160</maxsymbols>
-        <maxunicodesymbols>70</maxunicodesymbols>
-        <supportflash>0</supportflash>
-        <supportdtdelivery>0</supportdtdelivery>
-        <supportcheckdelivery>1</supportcheckdelivery>
-        <supportunicode>1</supportunicode>
-        <captcha>1</captcha>
-        <gateurl>Страница отправки</gateurl>
-      </info>
-      <classprops>
-        <encoding>UTF-8</encoding>
-        ....
-      </classprops>
-    </gate>
+<?xml version="1.0" encoding="UTF-8"?>
+  <gate>
+  <name>GateName</name>
+  <caption>Имя оператора</caption>
+  <type>SMS</type>
+  <class>HTTP</class>
+  <version>1</version>
+  <priority>10</priority>
+  <prefixlist>
+    <prefix start="+7 901100" end="+7 902200" format="1.3.7" tag="1"/>
+    <prefix start="+7 904"/>
+  </prefixlist>
+  <info>
+    <maxsymbols>160</maxsymbols>
+    <maxunicodesymbols>70</maxunicodesymbols>
+    <supportflash>0</supportflash>
+    <supportdtdelivery>0</supportdtdelivery>
+    <supportcheckdelivery>1</supportcheckdelivery>
+    <supportunicode>1</supportunicode>
+    <captcha>1</captcha>
+    <gateurl>Страница отправки</gateurl>
+  </info>
+  <classprops>
+    <encoding>UTF-8</encoding>
+    ....
+  </classprops>
+</gate>
 ```
 ## Параметры описания шлюза
 **name** - внутреннее уникальное имя оператора, обычно совпадает с именем файла. Рекомендуется имя давать латинскими буквами без пробелов
